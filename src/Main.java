@@ -5,13 +5,12 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        // HashMap to store candidate vote counts
         Map<String, Integer> votes = new HashMap<>();
         Scanner scanner = new Scanner(System.in);
 
         System.out.println("Votos:");
-        // Simulate input. In a real scenario, this would come from a secure source.
-        // For this example, we'll hardcode the inputs from the image.
+        
+        // Simulated input for votes
         String[] inputVotes = {
             "Candidato A 1",
             "Candidato A 1",
